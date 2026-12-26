@@ -9,8 +9,8 @@ lib.vim.mkSimplePlugin {
   plugin = pkgs.fetchFromGitHub {
     owner = "nvim-tree";
     repo = "nvim-web-devicons";
-    rev = "c0cfc1738361b5da1cd0a962dd6f774cc444f856";
-    sha256 = "1fwc0xrg07cr7x8cgksckqlkwbjl3nh0qvailp89zd35al9pzw4g";
+    rev = "a4ae0b8c865d28e45eb364168ec0548cc54ab82b";
+    sha256 = "0xnly8lvai28xp7rl8bgin64caayx0dl9fc7hqgjl5j55hpp2avf";
   };
   noSetup = true;
   moduleName = "devicons";
