@@ -12,8 +12,8 @@ with lib; let
   src = pkgs.fetchFromGitHub {
     owner = "neovim";
     repo = "nvim-lspconfig";
-    rev = "cf97d2485fc3f6d4df1b79a3ea183e24c272215e";
-    sha256 = "1vs6cwa07a18p1c8q4z8gfqp7iki4qwdk10ahyv4sfgk0s1wdk9j";
+    rev = "f8af3741eff36b4034edcf7f624e461ce3e0d055";
+    sha256 = "0ilpy4wafi5cyfsjhh19r89s24fmvsi1s318252q2r7ipfdjliwm";
   };
 
   mkServerConfig = name: value: let
@@ -37,8 +37,8 @@ with lib; let
   cmp-nvim-lsp = pkgs.fetchFromGitHub {
     owner = "hrsh7th";
     repo = "cmp-nvim-lsp";
-    rev = "39e2eda76828d88b773cc27a3f61d2ad782c922d";
-    sha256 = "13zcw6c7zppvbsjlr8yj3vml6ayalvhjbbqszljmn1f9hmkpwg89";
+    rev = "cd4ee08a988deb47ac3726f418fb27fe1a95729d";
+    sha256 = "1i40g1kdxs04nvwjijq20ykf23bfikkyp7j13xv0ycfj597g1q0f";
   };
 
   serverConfigurations = lib.attrsets.mapAttrsToList mkServerConfig cfg.servers;
