@@ -8,8 +8,8 @@ with lib; let
   src = pkgs.fetchFromGitHub {
     owner = "nvim-treesitter";
     repo = "nvim-treesitter";
-    rev = "64f6f0ab4e3f613aa682eb5fe29c5025db500ddd";
-    sha256 = "1cis4gm58rhz297g5inhh24fmf3amcxlq5cm46w01155zrm3gpvj";
+    rev = "3ca18ed2ea06d79102f9996e06551a5af2ec1814";
+    sha256 = "0zq1ii9jw675pyc364bb4yb4p6ki7m425n6kql5hyqxz8gplvl1n";
   };
   cfg = config.treesitter;
   configuredExtensions = builtins.mapAttrs (n: v:

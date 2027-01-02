@@ -7,8 +7,8 @@
   src = pkgs.fetchFromGitHub {
     owner = "folke";
     repo = "lazy.nvim";
-    rev = "44cd12fa2709a4de644b1d7c2773d5c59df07a66";
-    sha256 = "0x8483bfrpzwc0nm190r6xdgg1ggr2rvc8k0dasvii2wxjhj5ns6";
+    rev = "bd97f99410c0297f142a22fed82620876ac78a49";
+    sha256 = "122y1c5vjh8m6x294mc1rdy1a5f998ni0ri6d86gajzl18a8c3lq";
   };
   mkPlugNameDrv = plug:
     pkgs.stdenv.mkDerivation rec {
